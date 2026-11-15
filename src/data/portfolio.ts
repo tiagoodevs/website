@@ -170,6 +170,7 @@ export const stackGroups: StackGroup[] = [
         icon: "visualstudiocode",
         color: "#007acc",
       },
+      { name: "Luau", short: "Lu", icon: "luau", color: "#00a2ff" },
       { name: "Obsidian", short: "Ob", icon: "obsidian", color: "#7c3aed" },
       { name: "Tailscale", short: "Ta", icon: "tailscale", color: "#242424" },
       { name: "Linux", short: "Li", icon: "linux", color: "#c9a300" },
@@ -344,7 +345,13 @@ export const projects: Project[] = [
     description:
       "A personal portfolio built with clean UI and smooth motion — designed to get out of the way and let the work speak.",
     tags: ["React", "Next.js", "Tailwind"],
-    links: [{ label: "GitHub", href: "https://github.com/tiagoodevs/website", kind: "github" }],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/tiagoodevs/website",
+        kind: "github",
+      },
+    ],
     glyph: "TS",
     accent: "#62605c",
     accentAlt: "#c4c2bd",
