@@ -281,8 +281,8 @@ export default function Home() {
                 </a>
               </li>
               <li>
-                <a className={linkClass} href="mailto:hello@breaddevv.cc">
-                  hello@breaddevv.cc
+                <a className={linkClass} href="mailto:hi@tiagodevs.net">
+                  hi@tiagodevs.net
                 </a>
               </li>
               <li>
