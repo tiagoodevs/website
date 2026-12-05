@@ -291,7 +291,7 @@ export function Hero() {
             <li>
               <a
                 className="underline decoration-muted hover:decoration-accent"
-                href="mailto:hello@breaddevv.cc"
+                href="mailto:hi@tiagodevs.net"
               >
                 Email
               </a>
