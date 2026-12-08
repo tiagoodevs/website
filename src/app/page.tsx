@@ -221,7 +221,7 @@ export default function Home() {
 
           <section id="experience" className="py-14 sm:py-20">
             <SectionHeading number="04" title="Experience">
-              Where I&apos;ve worked. Where I still show up.
+              My current workplaces.
             </SectionHeading>
 
             <ol className="mt-8 border-t border-rule">
