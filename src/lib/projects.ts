@@ -71,19 +71,19 @@ export const roles: readonly Role[] = [
       "Day-to-day operations, teams, projects, and company-wide decisions. Still contributes to development and infrastructure when it counts.",
   },
   {
+    title: "Independent Contractor",
+    company: "Sleepy Lab Innovations Inc.",
+    href: "https://sleepylab.ca",
+    dates: "Since Dec 2026",
+    description:
+      "Builds and ships products across the stack, working directly with Sleepy Lab Innovations's executives.",
+  },
+  {
     title: "Director",
     company: "Monitry Ltd.",
     href: "https://monitry.net",
     dates: "Since May 2026",
     description:
       "Operations, team, product, and organisational decisions across the platform.",
-  },
-  {
-    title: "Maintainer",
-    company: "Orbit",
-    href: "https://github.com/PlanetaryOrbit/orbit",
-    dates: "Since Jan 2026",
-    description:
-      "Maintained the HRM platform across development, infrastructure, community needs, and contributor coordination.",
   },
 ];
